@@ -1,0 +1,3 @@
+// nombre: goals-service
+// scripts: start, dev
+// dependencies: express, @prisma/client
