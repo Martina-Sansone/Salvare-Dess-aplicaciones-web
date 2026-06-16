@@ -1,0 +1,5 @@
+// Servicios: api-gateway (3000), auth-service (3001),
+// savings-service (3002), goals-service (3003),
+// achievements-service (3004), notifications-service (3005).
+// Variables de entorno con URLs de cada servicio entre sí.
+// Sin base de datos en este compose - solo los servicios.
