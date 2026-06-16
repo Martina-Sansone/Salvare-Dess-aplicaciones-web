@@ -1,0 +1,3 @@
+// nombre: achievements-service
+// scripts: start, dev
+// dependencies: express, amqplib, @prisma/client
