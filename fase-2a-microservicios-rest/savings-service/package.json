@@ -1,0 +1,3 @@
+// nombre: savings-service
+// scripts: start, dev
+// dependencies: express, axios, @prisma/client
