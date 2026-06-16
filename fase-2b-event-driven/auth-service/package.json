@@ -1,0 +1,3 @@
+// nombre: auth-service
+// scripts: start, dev
+// dependencies: express, jsonwebtoken, bcryptjs, @prisma/client

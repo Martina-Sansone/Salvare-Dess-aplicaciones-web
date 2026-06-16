@@ -1,0 +1,3 @@
+// nombre: api-gateway
+// scripts: start, dev
+// dependencies: express, http-proxy-middleware, jsonwebtoken
