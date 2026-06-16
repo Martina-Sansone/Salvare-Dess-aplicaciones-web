@@ -1,0 +1,3 @@
+// nombre: notifications-service
+// scripts: start, dev
+// dependencies: express, nodemailer, axios
