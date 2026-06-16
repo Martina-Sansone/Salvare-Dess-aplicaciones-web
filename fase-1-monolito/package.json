@@ -1,0 +1,4 @@
+// nombre: salvare-monolito
+// scripts: start, dev, test
+// dependencies: express, prisma, @prisma/client, jsonwebtoken, bcryptjs, dotenv, cors, helmet, express-validator, nodemailer
+// devDependencies: nodemon, jest
